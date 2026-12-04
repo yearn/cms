@@ -12,23 +12,6 @@ const nextConfig: NextConfig = {
           { key: 'Strict-Transport-Security', value: 'max-age=31536000' },
           { key: 'X-Content-Type-Options', value: 'nosniff' },
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
-          {
-            key: 'Content-Security-Policy',
-            value: [
-              "default-src 'self'",
-              process.env.NODE_ENV === 'development'
-                ? "script-src 'self' 'unsafe-inline' 'unsafe-eval'"
-                : "script-src 'self' 'unsafe-inline'",
-              "script-src-attr 'none'",
-              "style-src 'self' 'unsafe-inline'",
-              "img-src 'self' https: data: blob:",
-              "connect-src 'self' https://rpc.yearn.fi https://cdn.jsdelivr.net",
-              "object-src 'none'",
-              "base-uri 'none'",
-              "frame-ancestors 'none'",
-              "form-action 'self'",
-            ].join('; '),
-          },
         ],
       },
     ]
