@@ -19,9 +19,10 @@ const nextConfig: NextConfig = {
               process.env.NODE_ENV === 'development'
                 ? "script-src 'self' 'unsafe-inline' 'unsafe-eval'"
                 : "script-src 'self' 'unsafe-inline'",
+              "script-src-attr 'none'",
               "style-src 'self' 'unsafe-inline'",
               "img-src 'self' https: data: blob:",
-              "connect-src 'self' https://rpc.yearn.fi",
+              "connect-src 'self' https://rpc.yearn.fi https://cdn.jsdelivr.net",
               "object-src 'none'",
               "base-uri 'none'",
               "frame-ancestors 'none'",
