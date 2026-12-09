@@ -33262,5 +33262,27 @@
     "description": "",
     "category": "",
     "decimals": 18
+  },
+  {
+    "address": "0xdcc3ec9af62dfcb63033243e90481eb18baeb897",
+    "chainId": 1,
+    "name": "OUSD/USDT",
+    "symbol": "OUSD/USDT",
+    "displayName": "OUSD/USDT",
+    "displaySymbol": "OUSD/USDT",
+    "description": "",
+    "category": "",
+    "decimals": 18
+  },
+  {
+    "address": "0x625e92624bc2d88619accc1788365a69767f6200",
+    "chainId": 1,
+    "name": "pyUSD/crvUSD",
+    "symbol": "PYcrvUSD",
+    "displayName": "pyUSD/crvUSD",
+    "displaySymbol": "PYcrvUSD",
+    "description": "",
+    "category": "",
+    "decimals": 18
   }
 ]

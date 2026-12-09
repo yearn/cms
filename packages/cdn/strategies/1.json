@@ -19026,5 +19026,41 @@
     "displayName": "",
     "description": "",
     "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0x3df4427b9f4da2b5ab6384e30b319b300271d501",
+    "name": "StrategyConvexFactory-OUSD/USDT",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0x6be5342147fafff9fd4bf22d44eb7ca47f317aa8",
+    "name": "StrategyCurveBoostedFactory-OUSD/USDT",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0x194ef83014665474c76c3b7e0b091bea017855a2",
+    "name": "StrategyCurveBoostedFactory-PYcrvUSD",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0x7cf47a1420405d2c9d1633da2012cb36bc27ba9b",
+    "name": "StrategyConvexFactory-PYcrvUSD",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
   }
 ]
