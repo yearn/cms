@@ -15,7 +15,7 @@ interface KongResponse {
   }
 }
 
-const KONG_ENDPOINT = 'https://kong.yearn.farm/api/gql'
+const KONG_ENDPOINT = 'https://kong.yearn.fi/api/gql'
 const KONG_QUERY = `
   query {
     strategies {
