@@ -2099,5 +2099,16 @@
     "description": "",
     "category": "",
     "decimals": 18
+  },
+  {
+    "address": "0x0000006238e3c7797ae71827da303560bae1b125",
+    "chainId": 8453,
+    "name": "Brazilian Real Stablecoin",
+    "symbol": "BRS",
+    "displayName": "Brazilian Real Stablecoin",
+    "displaySymbol": "BRS",
+    "description": "",
+    "category": "yVault",
+    "decimals": 6
   }
 ]
