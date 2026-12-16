@@ -19062,5 +19062,23 @@
     "displayName": "",
     "description": "",
     "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0xfd9494bfb528a1f63bb3c29682857bbcf829a820",
+    "name": "stcUSD/USDC Flex Looper",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0x8693995e6312add8a3a20c9e8c814f4583b31e4b",
+    "name": "Flex stcUSD/USDC Lender",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
   }
 ]
