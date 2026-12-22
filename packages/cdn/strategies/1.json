@@ -19080,5 +19080,50 @@
     "displayName": "",
     "description": "",
     "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0xd5c19ca24191419df37273bfc37b0c47d61f14db",
+    "name": "Liquity V2 WETH Stability Pool",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0x621b4f1308eddd8f8805f17e963d6506b12246c5",
+    "name": "siUSD Pendle PT Maxi",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0x93b0b74e7b44293e3935def9c26b5689674021de",
+    "name": "Liquity V2 wstETH Stability Pool",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0x3b8214d12fd913e629ba6ff593efeca449e29647",
+    "name": "Liquity V2 rETH Stability Pool",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0x31ceee6d635083304bf52c451e9ee1b07bb04c0c",
+    "name": "stcUSD Pendle PT Maxi",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
   }
 ]
