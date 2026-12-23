@@ -19125,5 +19125,50 @@
     "displayName": "",
     "description": "",
     "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0x89c5b5b72bf405f70f1369b7e801bc5555f4a797",
+    "name": "USDC to yvUSDS-1 Depositor",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0x08293f210a0ad93ce3c5f11809e43aba8007f88f",
+    "name": "Flex siUSD/USDC Lender",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0x077e765b771c60bf008bbf7ff06add4a03be2fa3",
+    "name": "Flex stcUSD/USDC Lender",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0xf57cc63fcfe95c4063bd15110bd581846a43479d",
+    "name": "USDC to yvUSDS-1 Depositor",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
+  },
+  {
+    "chainId": 1,
+    "address": "0x37c5d4bd8c46fdcf47fd7f34c0ffbe0c7c8e5ac5",
+    "name": "Flex yvUSDS-1/sUSDS Lender",
+    "isRetired": false,
+    "displayName": "",
+    "description": "",
+    "protocols": []
   }
 ]
