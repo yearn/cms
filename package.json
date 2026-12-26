@@ -13,6 +13,10 @@
   "workspaces": [
     "packages/*"
   ],
+  "overrides": {
+    "source-map-js": "1.2.2",
+    "ws": "8.23.0"
+  },
   "devDependencies": {
     "@biomejs/biome": "2.4.16"
   }
