@@ -2692,7 +2692,7 @@
     "address": "0x9eb7675377d1191bed352552267e5b5e592fcf53",
     "name": "Truemarket USDC yVault",
     "registry": "0xd40ecf29e001c76dcc4cc0d9cd50520ce845b038",
-    "isRetired": false,
+    "isRetired": true,
     "isHidden": true,
     "isAggregator": false,
     "isBoosted": false,
